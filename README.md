@@ -1,2 +1,2 @@
-# SBS-Toolbo
+# SBS-Toolbox
 空降助手服务器启动器与配置文件修改器二合一工具箱
